@@ -9,7 +9,7 @@
 * [x] callable - 回调函数；
 * [ ] callable to value 类型转换；
 
-扩展拼装
+扩展组装
 （尽量按照 wrapper 方式实现 wrapper { implementor } 便于进行传递）
 * [ ] extension - zend_module
 * [ ] function_entry - 包裹 c++ 原生函数；
